@@ -1,48 +1,45 @@
-# Unit Converter
+# 🔄 Unit Converter – Python
 
-A simple Python project that converts different units using a menu-driven program.
+A beginner-friendly **Unit Converter application built using Python** that allows users to convert between different measurement units through a simple, menu-driven interface.
 
-## Features
+## ✨ Features
 
-* Length Converter
+- **Length Conversion**
+  - Kilometers to Miles
+  - Miles to Kilometers
 
-  * Kilometers to Miles
-  * Miles to Kilometers
+- **Weight Conversion**
+  - Kilograms to Pounds
+  - Pounds to Kilograms
 
-* Weight Converter
+- **Temperature Conversion**
+  - Celsius to Fahrenheit
+  - Fahrenheit to Celsius
 
-  * Kilograms to Pounds
-  * Pounds to Kilograms
+## 🛠️ Requirements
 
-* Temperature Converter
+- Python 3 or later
 
-  * Celsius to Fahrenheit
-  * Fahrenheit to Celsius
+## 🚀 How to Run
 
-## Requirements
-
-* Python 3
-
-## How to Run
-
-1. Download or clone this project.
-2. Open the project folder.
-3. Run the file:
+1. Download or clone this repository.
+2. Navigate to the project directory.
+3. Execute the following command:
 
 ```bash
 python unit_converter.py
 ```
 
-If you are using Linux:
+For Linux users:
 
 ```bash
 python3 unit_converter.py
 ```
 
-## File
+## 📁 Project Structure
 
-* `unit_converter.py` - Main Python program
+- `unit_converter.py` – Contains the main program and all unit conversion operations.
 
-## Author
+## 👨‍💻 Author
 
-Made for learning Python and practicing functions, loops, and conditional statements.
+Developed as a beginner Python project to practice and strengthen programming fundamentals, including functions, loops, conditional statements, and user input handling.
